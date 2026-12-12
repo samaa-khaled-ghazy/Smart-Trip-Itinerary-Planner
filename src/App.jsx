@@ -96,6 +96,33 @@ function Workspace() {
     return () => window.removeEventListener('popstate', onPopState);
   }, []);
 
+  /* ---------------- effect: ?seed loads public/seed-data.json ----------- */
+  useEffect(() => {
+    if (!hydrated) return undefined;
+    const params = new URLSearchParams(window.location.search);
+    if (!params.has('seed')) return undefined;
+    const controller = new AbortController();
+    fetch(`${import.meta.env.BASE_URL}seed-data.json`, { signal: controller.signal })
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error('Run `npm run seed` first.'))))
+      .then((seed) => {
+        actions.replaceData(seed);
+        toast({
+          type: 'success',
+          title: `Loaded ${Object.keys(seed.activities).length} seeded activities`,
+        });
+      })
+      .catch((err) => {
+        if (err.name !== 'AbortError')
+          toast({ type: 'error', title: 'Seed file not found', message: err.message });
+      })
+      .finally(() => {
+        params.delete('seed');
+        const qs = params.toString();
+        window.history.replaceState(null, '', `${window.location.pathname}${qs ? `?${qs}` : ''}`);
+      });
+    return () => controller.abort();
+  }, [hydrated, actions, toast]);
+
   /* ---------------- derived counts for the toolbar ---------------------- */
   const { matchCount, totalCount } = useMemo(() => {
     if (!data) return { matchCount: 0, totalCount: 0 };
