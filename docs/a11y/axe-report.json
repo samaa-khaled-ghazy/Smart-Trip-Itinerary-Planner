@@ -1,0 +1,55 @@
+{
+  "url": "http://localhost:4173/",
+  "date": "2026-12-12T19:49:48.014Z",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "best-practice"
+  ],
+  "results": [
+    {
+      "state": "01-board-light",
+      "violations": [],
+      "passes": 48,
+      "incomplete": 2
+    },
+    {
+      "state": "02-edit-modal",
+      "violations": [],
+      "passes": 22,
+      "incomplete": 0
+    },
+    {
+      "state": "03-view-modal",
+      "violations": [],
+      "passes": 20,
+      "incomplete": 0
+    },
+    {
+      "state": "04-confirm-dialog",
+      "violations": [],
+      "passes": 18,
+      "incomplete": 0
+    },
+    {
+      "state": "05-conflict-modal",
+      "violations": [],
+      "passes": 23,
+      "incomplete": 0
+    },
+    {
+      "state": "06-board-dark",
+      "violations": [],
+      "passes": 48,
+      "incomplete": 2
+    },
+    {
+      "state": "07-empty-filter-dark",
+      "violations": [],
+      "passes": 47,
+      "incomplete": 2
+    }
+  ]
+}

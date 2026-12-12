@@ -58,7 +58,7 @@ export default function Modal({
         tabIndex={-1}
         className={`animate-pop relative flex max-h-[92vh] w-full ${SIZES[size]} flex-col overflow-hidden rounded-t-3xl border border-stone-200 bg-paper shadow-2xl sm:rounded-3xl dark:border-slate-700 dark:bg-night-2`}
       >
-        <header className="flex items-start gap-3 border-b border-stone-200/80 px-6 pt-5 pb-4 dark:border-slate-700">
+        <div className="flex items-start gap-3 border-b border-stone-200/80 px-6 pt-5 pb-4 dark:border-slate-700">
           {icon && (
             <span
               className={`mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${iconTone}`}
@@ -84,12 +84,12 @@ export default function Modal({
           >
             <Icon name="x" className="h-5 w-5" />
           </button>
-        </header>
+        </div>
         <div className="flex-1 overflow-y-auto px-6 py-5">{children}</div>
         {footer && (
-          <footer className="flex flex-wrap items-center justify-end gap-2 border-t border-stone-200/80 bg-paper-2/50 px-6 py-4 dark:border-slate-700 dark:bg-night/40">
+          <div className="flex flex-wrap items-center justify-end gap-2 border-t border-stone-200/80 bg-paper-2/50 px-6 py-4 dark:border-slate-700 dark:bg-night/40">
             {footer}
-          </footer>
+          </div>
         )}
       </div>
     </div>,

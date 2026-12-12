@@ -80,7 +80,7 @@ export default function Toolbar({
     : [];
 
   return (
-    <div className="px-4 py-3 sm:px-6">
+    <section aria-label="Search, filters and actions" className="px-4 py-3 sm:px-6">
       <div className="flex flex-wrap items-center gap-2">
         {/* search */}
         <div className="relative min-w-[14rem] flex-1 basis-64 sm:max-w-sm">
@@ -253,6 +253,6 @@ export default function Toolbar({
           onCrash={onCrash}
         />
       )}
-    </div>
+    </section>
   );
 }
