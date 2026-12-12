@@ -224,6 +224,21 @@ export function moveInArray(list, from, to) {
   return next;
 }
 
+/* ---------------------------------------------------------------- sync -- */
+
+const META_KEYS = new Set(['version', 'lastModifiedAt']);
+
+/** True when two entity copies hold the same user data (ignores sync metadata). */
+export function sameContent(a, b) {
+  if (!a || !b) return false;
+  const keys = new Set([...Object.keys(a), ...Object.keys(b)]);
+  for (const k of keys) {
+    if (META_KEYS.has(k)) continue;
+    if (JSON.stringify(a[k]) !== JSON.stringify(b[k])) return false;
+  }
+  return true;
+}
+
 /* ---------------------------------------------------------------- misc -- */
 
 /** True if keyboard shortcuts should be ignored because the user is typing. */

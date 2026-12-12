@@ -254,5 +254,5 @@ export function generateSeedData({ count = 520, dayCount = 8, seed = 2026 } = {}
       tags,
     });
   }
-  return assemble('Grand Egypt Tour (500+ seed)', 400000, days, now);
+  return assemble('Grand Egypt Tour (500+ seed)', 800000, days, now);
 }

@@ -18,7 +18,7 @@ import {
 } from '../services/api.js';
 import { isValidTripData } from '../utils/validators.js';
 import { createStarterTrip } from '../utils/seed.js';
-import { uuid, pluralize } from '../utils/helpers.js';
+import { uuid, pluralize, sameContent } from '../utils/helpers.js';
 import { useToast } from '../components/Toast.jsx';
 import { resetMockServer } from '../mocks/handlers.js';
 
@@ -118,41 +118,79 @@ export function TripProvider({ children, mockReady = Promise.resolve(true) }) {
         }
         dispatchSync({ type: 'SET_SYNC_STATUS', status: 'syncing' });
 
-        const live = getEntity(s.data, m.entity, m.entityId);
-        if (m.op === 'upsert' && !live) {
-          // Entity was deleted locally afterwards — the later delete covers it.
-          dispatchSync({ type: 'MUTATION_SUCCEEDED', mutation: m, server: null, meta: meta() });
-          continue;
-        }
-        const baseVersion = live?.version ?? m.before?.version ?? 0;
+        // Send every mutation produced by the same user action in parallel
+        // (e.g. a cross-day move = 1 card + 2 columns), then settle them.
+        const batch = s.pendingQueue.filter((x) => !x.done && x.groupId === m.groupId);
+        const results = await Promise.allSettled(
+          batch.map((mut) => {
+            const live = getEntity(stateRef.current.data, mut.entity, mut.entityId);
+            // Entity deleted locally afterwards — the later delete covers it.
+            if (mut.op === 'upsert' && !live) return Promise.resolve(null);
+            const baseVersion = live?.version ?? mut.before?.version ?? 0;
+            return pushMutation(mut, live, baseVersion);
+          }),
+        );
 
-        try {
-          const server = await pushMutation(m, live, baseVersion);
-          dispatchSync({ type: 'MUTATION_SUCCEEDED', mutation: m, server, meta: meta() });
-        } catch (err) {
-          if (err instanceof ApiError && err.status === 409) {
-            dispatchSync({ type: 'CONFLICT_DETECTED', mutation: m, server: err.body.server });
-            toastRef.current.announce(
-              `Sync conflict on "${m.label}". Choose which version to keep.`,
-              'assertive',
-            );
-            break;
-          }
-          if (err instanceof ApiError && err.status >= 500 && !m.compensating) {
-            // Optimistic rollback: revert every entity touched by this action.
+        let failed500 = null;
+        let conflictAt = null;
+        let networkError = null;
+        results.forEach((r, i) => {
+          const mut = batch[i];
+          const err = r.reason;
+          const live = getEntity(stateRef.current.data, mut.entity, mut.entityId);
+          if (r.status === 'fulfilled') {
             dispatchSync({
-              type: 'MUTATION_FAILED',
-              mutation: m,
-              error: err.message,
+              type: 'MUTATION_SUCCEEDED',
+              mutation: mut,
+              server: r.value,
               meta: meta(),
             });
-            toastRef.current.toast({
-              type: 'error',
-              title: `Couldn't save: ${m.label}`,
-              message: `Server returned ${err.status}. Your change was reverted.`,
+          } else if (
+            err instanceof ApiError &&
+            err.status === 409 &&
+            sameContent(live, err.body.server)
+          ) {
+            // Nothing actually differs — just adopt the server's version number.
+            dispatchSync({
+              type: 'MUTATION_SUCCEEDED',
+              mutation: mut,
+              server: err.body.server,
+              meta: meta(),
             });
-            continue;
+          } else if (err instanceof ApiError && err.status === 409) {
+            conflictAt ??= { mutation: mut, server: err.body.server };
+          } else if (err instanceof ApiError && err.status >= 500) {
+            failed500 ??= { mutation: mut, error: err };
+          } else {
+            networkError ??= err;
           }
+        });
+
+        if (failed500 && !failed500.mutation.compensating) {
+          // Optimistic rollback: revert every entity touched by this action.
+          const { mutation, error } = failed500;
+          dispatchSync({ type: 'MUTATION_FAILED', mutation, error: error.message, meta: meta() });
+          toastRef.current.toast({
+            type: 'error',
+            title: `Couldn't save: ${mutation.label}`,
+            message: `Server returned ${error.status}. Your change was reverted.`,
+          });
+          toastRef.current.announce(
+            `Could not save ${mutation.label}. The change was reverted.`,
+            'assertive',
+          );
+          continue;
+        }
+        if (conflictAt) {
+          dispatchSync({ type: 'CONFLICT_DETECTED', ...conflictAt });
+          toastRef.current.announce(
+            `Sync conflict on "${conflictAt.mutation.label}". Choose which version to keep.`,
+            'assertive',
+          );
+          break;
+        }
+        if (failed500 || networkError) {
+          const err = networkError ?? failed500.error;
           dispatchSync({
             type: 'SET_SYNC_STATUS',
             status: err instanceof NetworkError ? 'offline' : 'error',

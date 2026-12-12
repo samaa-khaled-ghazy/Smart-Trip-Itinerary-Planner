@@ -9,6 +9,7 @@
  * - Configurable latency + toggleable HTTP 500 / 409 failures (see DevPanel).
  */
 import { http, HttpResponse, delay } from 'msw';
+import { sameContent } from '../utils/helpers.js';
 
 const DB_KEY = 'stp:mock-server-db';
 const CONFIG_KEY = 'stp:mock-config';
@@ -137,6 +138,11 @@ async function handlePut(entity, id, request) {
   }
 
   const existing = getServer(entity, id);
+  // Idempotent replay: the client re-sent a write we already stored (e.g. the
+  // tab reloaded before our 200 arrived). Same content -> acknowledge it.
+  if (existing && existing.version !== baseVersion && sameContent(existing, incoming)) {
+    return HttpResponse.json(existing, { status: 200 });
+  }
   if (existing && existing.version !== baseVersion) {
     return HttpResponse.json(
       {
