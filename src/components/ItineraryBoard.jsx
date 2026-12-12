@@ -1,8 +1,9 @@
-import { useCallback, useId, useMemo, useRef } from 'react';
+import { Profiler, useCallback, useId, useMemo, useRef } from 'react';
 import DayColumn from './DayColumn.jsx';
 import Icon from './Icons.jsx';
 import { useTripActions, useTripState } from '../context/TripProvider.jsx';
 import { useToast } from './Toast.jsx';
+import { onRenderCallback } from '../utils/profiler.js';
 import {
   CARD_ROW_HEIGHT,
   computeColumnTotals,
@@ -177,24 +178,26 @@ export default function ItineraryBoard({
       </p>
       <div className="flex h-full items-start gap-4 px-4 pt-1 pb-5 sm:px-6">
         {columnViews.map(({ column, activities, totals, filtering }) => (
-          <DayColumn
-            key={column.id}
-            column={column}
-            activities={activities}
-            totalDuration={totals.duration}
-            totalCost={totals.cost}
-            totalCount={totals.count}
-            filtered={filtering}
-            currency={currency}
-            hintId={hintId}
-            onOpen={handleOpen}
-            onEdit={handleEdit}
-            onDelete={onRequestDelete}
-            onKeyboardMove={handleKeyboardMove}
-            onDropActivity={handleDrop}
-            onAddActivity={onAddActivity}
-            onRequestArchive={onRequestArchive}
-          />
+          // Per-column Profiler boundary: proves untouched columns don't re-render.
+          <Profiler key={column.id} id={`DayColumn:${column.title}`} onRender={onRenderCallback}>
+            <DayColumn
+              column={column}
+              activities={activities}
+              totalDuration={totals.duration}
+              totalCost={totals.cost}
+              totalCount={totals.count}
+              filtered={filtering}
+              currency={currency}
+              hintId={hintId}
+              onOpen={handleOpen}
+              onEdit={handleEdit}
+              onDelete={onRequestDelete}
+              onKeyboardMove={handleKeyboardMove}
+              onDropActivity={handleDrop}
+              onAddActivity={onAddActivity}
+              onRequestArchive={onRequestArchive}
+            />
+          </Profiler>
         ))}
 
         <button

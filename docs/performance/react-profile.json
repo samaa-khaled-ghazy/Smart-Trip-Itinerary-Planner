@@ -1,0 +1,1086 @@
+{
+  "url": "http://localhost:5173/",
+  "date": "2026-12-12T19:51:05.427Z",
+  "samples": {
+    "singleEdit": [
+      {
+        "id": "DayColumn:Unscheduled Ideas",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 13.299999999813735,
+        "startTime": 4353.90000000014,
+        "commitTime": 4356.300000000047
+      },
+      {
+        "id": "DayColumn:Day 1: Hatshepsut Temple",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 22.199999999720603,
+        "startTime": 4353.90000000014,
+        "commitTime": 4356.300000000047
+      },
+      {
+        "id": "DayColumn:Day 2: Dahshur",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 13.400000000139698,
+        "startTime": 4353.90000000014,
+        "commitTime": 4356.300000000047
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 14.900000000372529,
+        "startTime": 4353.90000000014,
+        "commitTime": 4356.300000000047
+      },
+      {
+        "id": "DayColumn:Day 4: Abu Simbel",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 19.40000000060536,
+        "startTime": 4353.90000000014,
+        "commitTime": 4356.300000000047
+      },
+      {
+        "id": "DayColumn:Day 5: the Citadel",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.699999999720603,
+        "startTime": 4353.90000000014,
+        "commitTime": 4356.300000000047
+      },
+      {
+        "id": "DayColumn:Day 6: Downtown Cairo",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 9.099999999860302,
+        "startTime": 4353.90000000014,
+        "commitTime": 4356.300000000047
+      },
+      {
+        "id": "DayColumn:Day 7: Bibliotheca Alexandrina",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 9.300000000046566,
+        "startTime": 4353.90000000014,
+        "commitTime": 4356.300000000047
+      },
+      {
+        "id": "DayColumn:Day 8: Mount Sinai",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.199999999953434,
+        "startTime": 4353.90000000014,
+        "commitTime": 4356.300000000047
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 0.6999999999534339,
+        "baseDuration": 123.20000000018626,
+        "startTime": 4353.300000000047,
+        "commitTime": 4356.300000000047
+      },
+      {
+        "id": "DayColumn:Unscheduled Ideas",
+        "phase": "update",
+        "actualDuration": 4.2999999998137355,
+        "baseDuration": 12.599999999860302,
+        "startTime": 4976.700000000186,
+        "commitTime": 4982.100000000093
+      },
+      {
+        "id": "DayColumn:Day 1: Hatshepsut Temple",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 22.199999999720603,
+        "startTime": 4981.100000000093,
+        "commitTime": 4982.100000000093
+      },
+      {
+        "id": "DayColumn:Day 2: Dahshur",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 13.400000000139698,
+        "startTime": 4981.200000000186,
+        "commitTime": 4982.100000000093
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 14.900000000372529,
+        "startTime": 4981.200000000186,
+        "commitTime": 4982.100000000093
+      },
+      {
+        "id": "DayColumn:Day 4: Abu Simbel",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 19.40000000060536,
+        "startTime": 4981.300000000047,
+        "commitTime": 4982.100000000093
+      },
+      {
+        "id": "DayColumn:Day 5: the Citadel",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.699999999720603,
+        "startTime": 4981.40000000014,
+        "commitTime": 4982.100000000093
+      },
+      {
+        "id": "DayColumn:Day 6: Downtown Cairo",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 9.099999999860302,
+        "startTime": 4981.40000000014,
+        "commitTime": 4982.100000000093
+      },
+      {
+        "id": "DayColumn:Day 7: Bibliotheca Alexandrina",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 9.300000000046566,
+        "startTime": 4981.40000000014,
+        "commitTime": 4982.100000000093
+      },
+      {
+        "id": "DayColumn:Day 8: Mount Sinai",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.199999999953434,
+        "startTime": 4981.5,
+        "commitTime": 4982.100000000093
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 6.399999999906868,
+        "baseDuration": 123.90000000037253,
+        "startTime": 4974.600000000093,
+        "commitTime": 4982.100000000093
+      },
+      {
+        "id": "DayColumn:Unscheduled Ideas",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 12.599999999860302,
+        "startTime": 4997.100000000093,
+        "commitTime": 4997.40000000014
+      },
+      {
+        "id": "DayColumn:Day 1: Hatshepsut Temple",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 22.199999999720603,
+        "startTime": 4997.100000000093,
+        "commitTime": 4997.40000000014
+      },
+      {
+        "id": "DayColumn:Day 2: Dahshur",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 13.400000000139698,
+        "startTime": 4997.100000000093,
+        "commitTime": 4997.40000000014
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 14.900000000372529,
+        "startTime": 4997.200000000186,
+        "commitTime": 4997.40000000014
+      },
+      {
+        "id": "DayColumn:Day 4: Abu Simbel",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 19.40000000060536,
+        "startTime": 4997.200000000186,
+        "commitTime": 4997.40000000014
+      },
+      {
+        "id": "DayColumn:Day 5: the Citadel",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.699999999720603,
+        "startTime": 4997.200000000186,
+        "commitTime": 4997.40000000014
+      },
+      {
+        "id": "DayColumn:Day 6: Downtown Cairo",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 9.099999999860302,
+        "startTime": 4997.300000000047,
+        "commitTime": 4997.40000000014
+      },
+      {
+        "id": "DayColumn:Day 7: Bibliotheca Alexandrina",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 9.300000000046566,
+        "startTime": 4997.300000000047,
+        "commitTime": 4997.40000000014
+      },
+      {
+        "id": "DayColumn:Day 8: Mount Sinai",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.199999999953434,
+        "startTime": 4997.300000000047,
+        "commitTime": 4997.40000000014
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 0.9000000001396984,
+        "baseDuration": 122.7000000004191,
+        "startTime": 4996.300000000047,
+        "commitTime": 4997.40000000014
+      },
+      {
+        "id": "DayColumn:Unscheduled Ideas",
+        "phase": "update",
+        "actualDuration": 7.5,
+        "baseDuration": 15.700000000186265,
+        "startTime": 5044.5,
+        "commitTime": 5052.600000000093
+      },
+      {
+        "id": "DayColumn:Day 1: Hatshepsut Temple",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 22.199999999720603,
+        "startTime": 5052.100000000093,
+        "commitTime": 5052.600000000093
+      },
+      {
+        "id": "DayColumn:Day 2: Dahshur",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 13.400000000139698,
+        "startTime": 5052.100000000093,
+        "commitTime": 5052.600000000093
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 14.900000000372529,
+        "startTime": 5052.200000000186,
+        "commitTime": 5052.600000000093
+      },
+      {
+        "id": "DayColumn:Day 4: Abu Simbel",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 19.40000000060536,
+        "startTime": 5052.200000000186,
+        "commitTime": 5052.600000000093
+      },
+      {
+        "id": "DayColumn:Day 5: the Citadel",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.699999999720603,
+        "startTime": 5052.200000000186,
+        "commitTime": 5052.600000000093
+      },
+      {
+        "id": "DayColumn:Day 6: Downtown Cairo",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 9.099999999860302,
+        "startTime": 5052.300000000047,
+        "commitTime": 5052.600000000093
+      },
+      {
+        "id": "DayColumn:Day 7: Bibliotheca Alexandrina",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 9.300000000046566,
+        "startTime": 5052.40000000014,
+        "commitTime": 5052.600000000093
+      },
+      {
+        "id": "DayColumn:Day 8: Mount Sinai",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.199999999953434,
+        "startTime": 5052.40000000014,
+        "commitTime": 5052.600000000093
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 8.599999999860302,
+        "baseDuration": 126.00000000046566,
+        "startTime": 5043.5,
+        "commitTime": 5052.600000000093
+      }
+    ],
+    "filterTyping": [
+      {
+        "id": "DayColumn:Unscheduled Ideas",
+        "phase": "update",
+        "actualDuration": 6.699999999953434,
+        "baseDuration": 5.699999999487773,
+        "startTime": 6395.800000000047,
+        "commitTime": 6463.100000000093
+      },
+      {
+        "id": "DayColumn:Day 1: Hatshepsut Temple",
+        "phase": "update",
+        "actualDuration": 8.299999999813735,
+        "baseDuration": 8.400000000372529,
+        "startTime": 6402.600000000093,
+        "commitTime": 6463.100000000093
+      },
+      {
+        "id": "DayColumn:Day 2: Dahshur",
+        "phase": "update",
+        "actualDuration": 3.3999999999068677,
+        "baseDuration": 4.099999999860302,
+        "startTime": 6411.100000000093,
+        "commitTime": 6463.100000000093
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 5,
+        "baseDuration": 6.599999999627471,
+        "startTime": 6414.600000000093,
+        "commitTime": 6463.100000000093
+      },
+      {
+        "id": "DayColumn:Day 4: Abu Simbel",
+        "phase": "update",
+        "actualDuration": 7.100000000093132,
+        "baseDuration": 7.000000000232831,
+        "startTime": 6419.800000000047,
+        "commitTime": 6463.100000000093
+      },
+      {
+        "id": "DayColumn:Day 5: the Citadel",
+        "phase": "update",
+        "actualDuration": 15.199999999953434,
+        "baseDuration": 13.300000000279397,
+        "startTime": 6427.100000000093,
+        "commitTime": 6463.100000000093
+      },
+      {
+        "id": "DayColumn:Day 6: Downtown Cairo",
+        "phase": "update",
+        "actualDuration": 7.300000000046566,
+        "baseDuration": 7.099999999860302,
+        "startTime": 6442.40000000014,
+        "commitTime": 6463.100000000093
+      },
+      {
+        "id": "DayColumn:Day 7: Bibliotheca Alexandrina",
+        "phase": "update",
+        "actualDuration": 5.7999999998137355,
+        "baseDuration": 4.7999999998137355,
+        "startTime": 6449.90000000014,
+        "commitTime": 6463.100000000093
+      },
+      {
+        "id": "DayColumn:Day 8: Mount Sinai",
+        "phase": "update",
+        "actualDuration": 7.100000000093132,
+        "baseDuration": 5.899999999674037,
+        "startTime": 6455.800000000047,
+        "commitTime": 6463.100000000093
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 67.69999999948777,
+        "baseDuration": 64.69999999902211,
+        "startTime": 6394.100000000093,
+        "commitTime": 6463.100000000093
+      },
+      {
+        "id": "DayColumn:Unscheduled Ideas",
+        "phase": "update",
+        "actualDuration": 1.8999999999068677,
+        "baseDuration": 5.399999999208376,
+        "startTime": 6504.200000000186,
+        "commitTime": 6524.800000000047
+      },
+      {
+        "id": "DayColumn:Day 1: Hatshepsut Temple",
+        "phase": "update",
+        "actualDuration": 4,
+        "baseDuration": 10.00000000023283,
+        "startTime": 6506.100000000093,
+        "commitTime": 6524.800000000047
+      },
+      {
+        "id": "DayColumn:Day 2: Dahshur",
+        "phase": "update",
+        "actualDuration": 1.7000000001862645,
+        "baseDuration": 3.800000000046566,
+        "startTime": 6510.100000000093,
+        "commitTime": 6524.800000000047
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 2.8999999999068677,
+        "baseDuration": 7.199999999953434,
+        "startTime": 6511.90000000014,
+        "commitTime": 6524.800000000047
+      },
+      {
+        "id": "DayColumn:Day 4: Abu Simbel",
+        "phase": "update",
+        "actualDuration": 1.6000000000931323,
+        "baseDuration": 5.600000000093132,
+        "startTime": 6514.800000000047,
+        "commitTime": 6524.800000000047
+      },
+      {
+        "id": "DayColumn:Day 5: the Citadel",
+        "phase": "update",
+        "actualDuration": 1.9000000001396984,
+        "baseDuration": 12.400000000372529,
+        "startTime": 6516.40000000014,
+        "commitTime": 6524.800000000047
+      },
+      {
+        "id": "DayColumn:Day 6: Downtown Cairo",
+        "phase": "update",
+        "actualDuration": 2,
+        "baseDuration": 7.099999999860302,
+        "startTime": 6518.40000000014,
+        "commitTime": 6524.800000000047
+      },
+      {
+        "id": "DayColumn:Day 7: Bibliotheca Alexandrina",
+        "phase": "update",
+        "actualDuration": 2.0999999998603016,
+        "baseDuration": 5,
+        "startTime": 6520.40000000014,
+        "commitTime": 6524.800000000047
+      },
+      {
+        "id": "DayColumn:Day 8: Mount Sinai",
+        "phase": "update",
+        "actualDuration": 2.0999999998603016,
+        "baseDuration": 5.799999999580905,
+        "startTime": 6522.5,
+        "commitTime": 6524.800000000047
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 20.199999999953434,
+        "baseDuration": 64.09999999916181,
+        "startTime": 6504.200000000186,
+        "commitTime": 6524.800000000047
+      }
+    ],
+    "drag": [
+      {
+        "id": "DayColumn:Day 1: Hatshepsut Temple",
+        "phase": "update",
+        "actualDuration": 1,
+        "baseDuration": 9.399999999906868,
+        "startTime": 8341.90000000014,
+        "commitTime": 8342.90000000014
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 1,
+        "baseDuration": 93.09999999962747,
+        "startTime": 8341.800000000047,
+        "commitTime": 8342.90000000014
+      },
+      {
+        "id": "DayColumn:Day 2: Dahshur",
+        "phase": "update",
+        "actualDuration": 2.300000000046566,
+        "baseDuration": 9.799999999813735,
+        "startTime": 8367.700000000186,
+        "commitTime": 8370.100000000093
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 2.300000000046566,
+        "baseDuration": 92.09999999962747,
+        "startTime": 8367.700000000186,
+        "commitTime": 8370.100000000093
+      },
+      {
+        "id": "DayColumn:Unscheduled Ideas",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.00000000023283,
+        "startTime": 8382,
+        "commitTime": 8392
+      },
+      {
+        "id": "DayColumn:Day 1: Hatshepsut Temple",
+        "phase": "update",
+        "actualDuration": 3.6000000000931323,
+        "baseDuration": 9.5,
+        "startTime": 8382,
+        "commitTime": 8392
+      },
+      {
+        "id": "DayColumn:Day 2: Dahshur",
+        "phase": "update",
+        "actualDuration": 5.999999999767169,
+        "baseDuration": 11.899999999441206,
+        "startTime": 8385.700000000186,
+        "commitTime": 8392
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.199999999022111,
+        "startTime": 8391.800000000047,
+        "commitTime": 8392
+      },
+      {
+        "id": "DayColumn:Day 4: Abu Simbel",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 9.100000000558794,
+        "startTime": 8391.800000000047,
+        "commitTime": 8392
+      },
+      {
+        "id": "DayColumn:Day 5: the Citadel",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.100000000093132,
+        "startTime": 8391.800000000047,
+        "commitTime": 8392
+      },
+      {
+        "id": "DayColumn:Day 6: Downtown Cairo",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 13.300000000279397,
+        "startTime": 8391.90000000014,
+        "commitTime": 8392
+      },
+      {
+        "id": "DayColumn:Day 7: Bibliotheca Alexandrina",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 8.999999999534339,
+        "startTime": 8391.90000000014,
+        "commitTime": 8392
+      },
+      {
+        "id": "DayColumn:Day 8: Mount Sinai",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10,
+        "startTime": 8391.90000000014,
+        "commitTime": 8392
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 10.699999999720603,
+        "baseDuration": 94.19999999902211,
+        "startTime": 8380.90000000014,
+        "commitTime": 8392
+      },
+      {
+        "id": "DayColumn:Unscheduled Ideas",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.00000000023283,
+        "startTime": 8403.5,
+        "commitTime": 8403.800000000047
+      },
+      {
+        "id": "DayColumn:Day 1: Hatshepsut Temple",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 9.5,
+        "startTime": 8403.5,
+        "commitTime": 8403.800000000047
+      },
+      {
+        "id": "DayColumn:Day 2: Dahshur",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 11.899999999441206,
+        "startTime": 8403.5,
+        "commitTime": 8403.800000000047
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.199999999022111,
+        "startTime": 8403.600000000093,
+        "commitTime": 8403.800000000047
+      },
+      {
+        "id": "DayColumn:Day 4: Abu Simbel",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 9.100000000558794,
+        "startTime": 8403.600000000093,
+        "commitTime": 8403.800000000047
+      },
+      {
+        "id": "DayColumn:Day 5: the Citadel",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.100000000093132,
+        "startTime": 8403.600000000093,
+        "commitTime": 8403.800000000047
+      },
+      {
+        "id": "DayColumn:Day 6: Downtown Cairo",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 13.300000000279397,
+        "startTime": 8403.600000000093,
+        "commitTime": 8403.800000000047
+      },
+      {
+        "id": "DayColumn:Day 7: Bibliotheca Alexandrina",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 8.999999999534339,
+        "startTime": 8403.600000000093,
+        "commitTime": 8403.800000000047
+      },
+      {
+        "id": "DayColumn:Day 8: Mount Sinai",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10,
+        "startTime": 8403.600000000093,
+        "commitTime": 8403.800000000047
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 0.8999999999068677,
+        "baseDuration": 93.99999999906868,
+        "startTime": 8402.700000000186,
+        "commitTime": 8403.800000000047
+      },
+      {
+        "id": "DayColumn:Unscheduled Ideas",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.00000000023283,
+        "startTime": 8437.600000000093,
+        "commitTime": 8448.40000000014
+      },
+      {
+        "id": "DayColumn:Day 1: Hatshepsut Temple",
+        "phase": "update",
+        "actualDuration": 6.2999999998137355,
+        "baseDuration": 13.299999999813735,
+        "startTime": 8437.700000000186,
+        "commitTime": 8448.40000000014
+      },
+      {
+        "id": "DayColumn:Day 2: Dahshur",
+        "phase": "update",
+        "actualDuration": 3.8999999999068677,
+        "baseDuration": 10.199999999487773,
+        "startTime": 8444.100000000093,
+        "commitTime": 8448.40000000014
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.199999999022111,
+        "startTime": 8448.100000000093,
+        "commitTime": 8448.40000000014
+      },
+      {
+        "id": "DayColumn:Day 4: Abu Simbel",
+        "phase": "update",
+        "actualDuration": 0.10000000009313226,
+        "baseDuration": 9.200000000651926,
+        "startTime": 8448.100000000093,
+        "commitTime": 8448.40000000014
+      },
+      {
+        "id": "DayColumn:Day 5: the Citadel",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10.100000000093132,
+        "startTime": 8448.200000000186,
+        "commitTime": 8448.40000000014
+      },
+      {
+        "id": "DayColumn:Day 6: Downtown Cairo",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 13.300000000279397,
+        "startTime": 8448.200000000186,
+        "commitTime": 8448.40000000014
+      },
+      {
+        "id": "DayColumn:Day 7: Bibliotheca Alexandrina",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 8.999999999534339,
+        "startTime": 8448.200000000186,
+        "commitTime": 8448.40000000014
+      },
+      {
+        "id": "DayColumn:Day 8: Mount Sinai",
+        "phase": "update",
+        "actualDuration": 0,
+        "baseDuration": 10,
+        "startTime": 8448.300000000047,
+        "commitTime": 8448.40000000014
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 11.49999999976717,
+        "baseDuration": 96.49999999906868,
+        "startTime": 8436.40000000014,
+        "commitTime": 8448.40000000014
+      }
+    ],
+    "scroll": [
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 8.100000000093132,
+        "baseDuration": 10.899999999208376,
+        "startTime": 9039.600000000093,
+        "commitTime": 9047.700000000186
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 8.100000000093132,
+        "baseDuration": 97.19999999925494,
+        "startTime": 9039.5,
+        "commitTime": 9047.700000000186
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 8.399999999906868,
+        "baseDuration": 15.999999999068677,
+        "startTime": 9076.200000000186,
+        "commitTime": 9084.800000000047
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 8.399999999906868,
+        "baseDuration": 102.29999999911524,
+        "startTime": 9076.100000000093,
+        "commitTime": 9084.800000000047
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 5.999999999767169,
+        "baseDuration": 15.799999998649582,
+        "startTime": 9115.300000000047,
+        "commitTime": 9121.5
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 5.999999999767169,
+        "baseDuration": 102.09999999869615,
+        "startTime": 9115.300000000047,
+        "commitTime": 9121.5
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 4,
+        "baseDuration": 13.899999998742715,
+        "startTime": 9156.600000000093,
+        "commitTime": 9160.700000000186
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 4,
+        "baseDuration": 100.19999999878928,
+        "startTime": 9156.600000000093,
+        "commitTime": 9160.700000000186
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 5.699999999720603,
+        "baseDuration": 14.399999998742715,
+        "startTime": 9192.700000000186,
+        "commitTime": 9201.100000000093
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 5.699999999720603,
+        "baseDuration": 100.69999999878928,
+        "startTime": 9192.700000000186,
+        "commitTime": 9201.100000000093
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 8.300000000046566,
+        "baseDuration": 17.59999999892898,
+        "startTime": 9230.300000000047,
+        "commitTime": 9238.700000000186
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 8.300000000046566,
+        "baseDuration": 103.89999999897555,
+        "startTime": 9230.300000000047,
+        "commitTime": 9238.700000000186
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 3.8999999999068677,
+        "baseDuration": 17.199999999254942,
+        "startTime": 9277.600000000093,
+        "commitTime": 9281.5
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 3.8999999999068677,
+        "baseDuration": 103.49999999930151,
+        "startTime": 9277.600000000093,
+        "commitTime": 9281.5
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 4.099999999860302,
+        "baseDuration": 16.399999999441206,
+        "startTime": 9320.600000000093,
+        "commitTime": 9324.90000000014
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 4.099999999860302,
+        "baseDuration": 102.69999999948777,
+        "startTime": 9320.600000000093,
+        "commitTime": 9324.90000000014
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 7.199999999953434,
+        "baseDuration": 18.399999999441206,
+        "startTime": 9357.700000000186,
+        "commitTime": 9365
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 7.199999999953434,
+        "baseDuration": 104.69999999948777,
+        "startTime": 9357.700000000186,
+        "commitTime": 9365
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 5.199999999953434,
+        "baseDuration": 19.09999999939464,
+        "startTime": 9395.600000000093,
+        "commitTime": 9400.800000000047
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 5.199999999953434,
+        "baseDuration": 105.3999999994412,
+        "startTime": 9395.600000000093,
+        "commitTime": 9400.800000000047
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 4.899999999906868,
+        "baseDuration": 19.399999999674037,
+        "startTime": 9437.100000000093,
+        "commitTime": 9442.100000000093
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 4.899999999906868,
+        "baseDuration": 105.6999999997206,
+        "startTime": 9437.100000000093,
+        "commitTime": 9442.100000000093
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 5.399999999674037,
+        "baseDuration": 18.99999999953434,
+        "startTime": 9476.40000000014,
+        "commitTime": 9482
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 5.399999999674037,
+        "baseDuration": 105.2999999995809,
+        "startTime": 9476.40000000014,
+        "commitTime": 9482
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 6.599999999860302,
+        "baseDuration": 20.299999999348074,
+        "startTime": 9518.200000000186,
+        "commitTime": 9524.90000000014
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 6.599999999860302,
+        "baseDuration": 106.59999999939464,
+        "startTime": 9518.200000000186,
+        "commitTime": 9524.90000000014
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 5.5,
+        "baseDuration": 20.699999999720603,
+        "startTime": 9557.5,
+        "commitTime": 9563.100000000093
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 5.5,
+        "baseDuration": 106.99999999976717,
+        "startTime": 9557.5,
+        "commitTime": 9563.100000000093
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 6.899999999674037,
+        "baseDuration": 18.799999999115244,
+        "startTime": 9593.600000000093,
+        "commitTime": 9601.5
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 6.899999999674037,
+        "baseDuration": 105.09999999916181,
+        "startTime": 9593.600000000093,
+        "commitTime": 9601.5
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 4.399999999906868,
+        "baseDuration": 16.299999999580905,
+        "startTime": 9639.40000000014,
+        "commitTime": 9643.90000000014
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 4.399999999906868,
+        "baseDuration": 102.59999999962747,
+        "startTime": 9639.40000000014,
+        "commitTime": 9643.90000000014
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 6.899999999906868,
+        "baseDuration": 17.99999999953434,
+        "startTime": 9677.600000000093,
+        "commitTime": 9684.600000000093
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 6.899999999906868,
+        "baseDuration": 104.2999999995809,
+        "startTime": 9677.600000000093,
+        "commitTime": 9684.600000000093
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 5.600000000093132,
+        "baseDuration": 17.800000000046566,
+        "startTime": 9717.300000000047,
+        "commitTime": 9723
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 5.699999999953434,
+        "baseDuration": 104.10000000009313,
+        "startTime": 9717.200000000186,
+        "commitTime": 9723
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 4.899999999906868,
+        "baseDuration": 16.5,
+        "startTime": 9759.90000000014,
+        "commitTime": 9765
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 5,
+        "baseDuration": 102.80000000004657,
+        "startTime": 9759.90000000014,
+        "commitTime": 9765
+      },
+      {
+        "id": "DayColumn:Day 3: Alexandria Corniche",
+        "phase": "update",
+        "actualDuration": 6.100000000093132,
+        "baseDuration": 18,
+        "startTime": 9794.5,
+        "commitTime": 9800.700000000186
+      },
+      {
+        "id": "ItineraryBoard",
+        "phase": "update",
+        "actualDuration": 6.2000000001862645,
+        "baseDuration": 104.30000000004657,
+        "startTime": 9794.5,
+        "commitTime": 9800.700000000186
+      }
+    ]
+  }
+}

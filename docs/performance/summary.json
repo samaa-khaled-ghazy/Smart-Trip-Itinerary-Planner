@@ -1,0 +1,45 @@
+[
+  {
+    "scenario": "after seeding",
+    "domCards": 72,
+    "totalActivities": 520
+  },
+  {
+    "scenario": "single-card edit",
+    "boardCommits": 4,
+    "boardTotalMs": 16.6,
+    "boardMaxCommitMs": 8.6,
+    "boardBaseDurationMs": 126,
+    "columnsActuallyRendered": 1,
+    "columnsSkippedByMemo": 8
+  },
+  {
+    "scenario": "filter typing \"lunch\"",
+    "boardCommits": 2,
+    "boardTotalMs": 87.9,
+    "boardMaxCommitMs": 67.7,
+    "boardBaseDurationMs": 64.7,
+    "columnsActuallyRendered": 9,
+    "columnsSkippedByMemo": 0,
+    "domCardsAfter": 39
+  },
+  {
+    "scenario": "cross-column drag",
+    "boardCommits": 5,
+    "boardTotalMs": 26.4,
+    "boardMaxCommitMs": 11.5,
+    "boardBaseDurationMs": 96.5,
+    "columnsActuallyRendered": 3,
+    "columnsSkippedByMemo": 6
+  },
+  {
+    "scenario": "scroll windowed column (20 steps)",
+    "boardCommits": 20,
+    "boardTotalMs": 118.4,
+    "boardMaxCommitMs": 8.4,
+    "boardBaseDurationMs": 107,
+    "columnsActuallyRendered": 1,
+    "columnsSkippedByMemo": 0,
+    "domCardsAfter": 77
+  }
+]
